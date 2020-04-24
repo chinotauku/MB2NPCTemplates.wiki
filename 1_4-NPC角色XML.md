@@ -46,7 +46,7 @@
 - **voice** 聲調
   >目前有底下這幾種\
 curt ironic earnest softspoken 
-- **age** 年齡 (整數數值)
+- **age** 年齡 (正整數數值)
   > 照遊戲內預設成年年齡來說，會是20以上
 - **default_group** 預設隊伍群組
   > 遊戲隊伍裡的分類，有這幾種:\
@@ -71,7 +71,6 @@ Lord(領主)\
 Wanderer (流浪者/可招募同伴)\
 Outlaw (法外者)\
 還有一個目前還沒有看到的 Preacher (傳道者/傳播者)
-
 - **civilianTemplate** 市民定裝範本參考對象
 - **battleTemplate** 戰鬥定裝範本參考對象
 - **skill_template** 技能範本參考對象
