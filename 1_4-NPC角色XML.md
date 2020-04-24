@@ -40,28 +40,27 @@
 下面是角色的每個項目詳細列表
 - **id**  程式中識別ID ([字串](https://zh.wikipedia.org/zh-tw/%E5%AD%97%E7%AC%A6%E4%B8%B2))
   > 雙引號(")內只能寫 英文、數字和_
-- **name**  名字
-  > 雙引號(")內寫法是\
-{=文本翻譯用亂數代號}名字 ([字串](https://zh.wikipedia.org/zh-tw/%E5%AD%97%E7%AC%A6%E4%B8%B2))
+- **name**  名字 ([字串](https://zh.wikipedia.org/zh-tw/%E5%AD%97%E7%AC%A6%E4%B8%B2))
+  > 雙引號(")內寫法是 {=文本翻譯用亂數代號}名字 
 - **voice** 聲調
   >目前有底下這幾種\
 curt ironic earnest softspoken 
 - **age** 年齡 (正整數數值)
   > 照遊戲內預設成年年齡來說，會是20以上
 - **default_group** 預設隊伍群組 ([字串](https://zh.wikipedia.org/zh-tw/%E5%AD%97%E7%AC%A6%E4%B8%B2))
-  > 遊戲隊伍裡的分類，有這幾種:\
+  > 遊戲隊伍裡的分類，有這幾種: \
 Infantry, Cavalry, Ranged, HorseArcher, Skinrmisher, HeavyInfantry, LightCavalry, HeavyCavalry\
 對應遊戲中的隊伍分類
 - **is_template** 是否為範本 ([布林值](https://zh.wikipedia.org/zh-tw/%E5%B8%83%E6%9E%97_(%E8%B3%87%E6%96%99%E9%A1%9E%E5%9E%8B)))
   > 如果為是"True"，\
 那麼會隨著遊戲進行，自動產生以這角色為範本的新角色
-- **is_hero** 是否為英雄 ([布林值](https://zh.wikipedia.org/zh-tw/%E5%B8%83%E6%9E%97_(%E8%B3%87%E6%96%99%E9%A1%9E%E5%9E%8B)))
+- **is_hero** 是否為英雄 ([布林值](https://zh.wikipedia.org/zh-tw/%E5%B8%83%E6%9E%97_(%E8%B3%87%E6%96%99%E9%A1%9E%E5%9E%8B)))\
+  > 應該是與有領地的領主有關，流浪者這邊設false也沒關係
 - **is_female** 是否為女性角色 ([布林值](https://zh.wikipedia.org/zh-tw/%E5%B8%83%E6%9E%97_(%E8%B3%87%E6%96%99%E9%A1%9E%E5%9E%8B)))
 - **culture** 文化 ([字串](https://zh.wikipedia.org/zh-tw/%E5%AD%97%E7%AC%A6%E4%B8%B2))
-  > Culture.文化ID\
-\
-在Native裡，文化ID有這幾種:\ 
-empire, sturgia, battania, vlandia, aserai, khuzait
+  > 雙引號(")內寫法是 Culture.文化ID\
+ \
+在Native裡，文化ID有這幾種: empire, sturgia, battania, vlandia, aserai, khuzait
 - **Occupation** 身份 ([字串](https://zh.wikipedia.org/zh-tw/%E5%AD%97%E7%AC%A6%E4%B8%B2))
   > 目前已知身份有這幾種:\
 NotAssigned(無身份)\
@@ -83,6 +82,52 @@ Outlaw (法外者)\
 接下來的標籤，基本上都是包在**NPCCharacter**標籤裡的子項目。
 ## 臉部 face
 每個角色的臉部代碼，可以參考[**捏角色與輸出代碼**](https://github.com/chinotauku/MB2NPCTemplates/wiki/1_3-%E6%8D%8F%E8%A7%92%E8%89%B2%E8%88%87%E8%BC%B8%E5%87%BA%E4%BB%A3%E7%A2%BC)來輸出代碼
+
+標籤結構
+````
+<face>
+ ...
+</face>
+````
+
+而子類別標籤主要有這兩種
+- **face_key_template** (字串)
+  > 基本寫法\
+  <face_key_template value="參考對象標籤名稱" />
+  預設的產生器參考對象，常見的有底下兩種\
+  NPCCharacter.villager_文化ID\
+  NPCCharacter.townswoman_文化ID\
+- **BodyProperties **(字串)
+  > <BodyProperties version="4" age="21".../>\
+  就是角色代碼
+  >> 流浪者/可招募同伴的年齡、體型基本上在這邊不適用
+
+並寫可以額外指定髮型與鬍子
+- **hair_tags**
+  > 基本寫法\
+  <hair_tag name ="髮型名稱"/>\
+  \
+  已知髮型標籤有這幾種\
+  >> 男性\
+  Bald, Ponytail, LongAndBushy, TiedAcrossBack, SlickedShort,
+           PartedAndCombedBack,Tousled, BraidedAndLong, Short, HighPonytail, 
+           Mohawk, PageBoy, Bowl, ShortAndThin, SlickedLong \
+  \
+  女性 (如果不行，請把中間大寫的英文字母替換成"_小寫英文字母")\
+  Bald, LongOverShoulder, TiedLongOverShoulder, AboveShoulderLength, TiedInBack, 
+          BraidedInBack, ShoulderLengthTied, Short, Cornrows, CornrowMohawk, 
+          BraidedAboveEars, Ukrainian, VeryShort, Resting_on_shoulders, Bobbed
+- **beard_tags**
+  > 基本寫法\
+  <hair_tag name ="鬍型名稱"/>\
+  \
+  已知鬍型標籤有這幾種 (如果不行，請把中間大寫的英文字母替換成"_小寫英文字母")\
+  >> NoBeard (Cleanshaven), ThinMustache, MustacheAndPatch,MediumMustache,WaxedMustache,DrooptyMustache,
+          LightGoatee, BushyGoatee, WaxedBreadWithShavedCheeks, BeardWithShavedCheeks, TrimmedDutch, Sideburns,
+          MediumDutch, LightShortBeard, HeavyShortBeard, PointedShortBeard, LightBeard, HeavyLongBeard, LongScragglyBeard, LongTiedBeard,
+          DroopingMustacheAndBeard, TiedBeardShavenCheeks, DutchTiedBeard
+
+接下來我以底下這個角色為範例，講解上面這一大段
 
 
 ## 技能 Skills
