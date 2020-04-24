@@ -2,7 +2,7 @@
   - 模組資料夾結構
   - 基本的XML 與 模組META
     - 基本XML寫法
-    - 模組META(SubModule.xml)
+    - 模組META(SubModule)
     - XML定義與連接
     - XML 路徑連結
   - 如何捏角色 與 輸出角色代碼
