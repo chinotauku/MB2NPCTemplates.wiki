@@ -20,7 +20,7 @@
 
 ## 基本資訊 NPCCHaracter
 每個角色的基本資訊，\
-基本上都是寫在**NPCCharacter**的項目裡，如下
+基本上都是寫在**NPCCharacter**開頭標籤的項目裡，如下
 ````
   <NPCCharacter id="spc_wanderer_template_1_tbh"
                 name="{=TUAZmuPgEN}the Beast Hunter"
@@ -79,6 +79,7 @@ Outlaw (法外者)\
   > 同上，是預設技能模板
 
 ## 臉部 face
+每個角色的臉部代碼，可以參考[捏角色與輸出代碼](https://github.com/chinotauku/MB2NPCTemplates/wiki/1_3-%E6%8D%8F%E8%A7%92%E8%89%B2%E8%88%87%E8%BC%B8%E5%87%BA%E4%BB%A3%E7%A2%BC)來輸出代碼
 
 ## 技能 Skills
 
