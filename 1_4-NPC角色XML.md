@@ -78,8 +78,12 @@ Outlaw (法外者)\
 - **skill_template** 技能範本參考對象 ([字串](https://zh.wikipedia.org/zh-tw/%E5%AD%97%E7%AC%A6%E4%B8%B2))
   > 同上，是預設技能模板
 
+\
+\
+接下來的標籤，基本上都是包在**NPCCharacter**標籤裡的子項目。
 ## 臉部 face
-每個角色的臉部代碼，可以參考[捏角色與輸出代碼](https://github.com/chinotauku/MB2NPCTemplates/wiki/1_3-%E6%8D%8F%E8%A7%92%E8%89%B2%E8%88%87%E8%BC%B8%E5%87%BA%E4%BB%A3%E7%A2%BC)來輸出代碼
+每個角色的臉部代碼，可以參考[**捏角色與輸出代碼**](https://github.com/chinotauku/MB2NPCTemplates/wiki/1_3-%E6%8D%8F%E8%A7%92%E8%89%B2%E8%88%87%E8%BC%B8%E5%87%BA%E4%BB%A3%E7%A2%BC)來輸出代碼
+
 
 ## 技能 Skills
 
