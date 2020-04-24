@@ -1,8 +1,8 @@
 [首頁](https://github.com/chinotauku/MB2NPCTemplates/wiki)
 - [教學(整理中)](https://github.com/chinotauku/MB2NPCTemplates/wiki/1-Turorial-%7C-%E6%95%99%E5%AD%B8)
   - [模組資料夾結構](https://github.com/chinotauku/MB2NPCTemplates/wiki/1-1-%E6%A8%A1%E7%B5%84%E8%B3%87%E6%96%99%E5%A4%BE%E7%B5%90%E6%A7%8B)
-  - 基本的XML與模組META
-    - [基本XML寫法]()
+  - [基本的XML與模組META](https://github.com/chinotauku/MB2NPCTemplates/wiki/1_2-%E5%9F%BA%E6%9C%AC%E7%9A%84XML%E8%88%87%E6%A8%A1%E7%B5%84META)
+    - [基本XML寫法](https://github.com/chinotauku/MB2NPCTemplates/wiki/1_2-%E5%9F%BA%E6%9C%AC%E7%9A%84XML%E8%88%87%E6%A8%A1%E7%B5%84META#xml%E7%9A%84%E5%9F%BA%E6%9C%AC%E8%AA%9E%E6%B3%95)
     - [模組META(SubModule)]()
     - [XML定義與連接]()
     - [XML路徑連結]()
