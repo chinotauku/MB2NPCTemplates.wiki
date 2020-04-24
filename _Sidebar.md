@@ -5,7 +5,7 @@
     - [基本XML寫法]()
     - [模組META(SubModule)]()
     - [XML定義與連接]()
-    - [XML 路徑連結]()
+    - [XML路徑連結]()
   - [如何捏角色 與 輸出角色代碼]()
   - [NPC角色XML (NPCCharacters)]()
     - [基本資訊]()
