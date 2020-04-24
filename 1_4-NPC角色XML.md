@@ -38,17 +38,17 @@
 如果看不懂怎麼寫，可以參考[這篇](https://github.com/chinotauku/MB2NPCTemplates/wiki/1_2-%E5%9F%BA%E6%9C%AC%E7%9A%84XML%E8%88%87%E6%A8%A1%E7%B5%84META#xml%E7%9A%84%E5%9F%BA%E6%9C%AC%E8%AA%9E%E6%B3%95)來學習寫XML的項目
 
 下面是角色的每個項目詳細列表
-- **id**  程式中識別ID
+- **id**  程式中識別ID ([字串](https://zh.wikipedia.org/zh-tw/%E5%AD%97%E7%AC%A6%E4%B8%B2))
   > 雙引號(")內只能寫 英文、數字和_
 - **name**  名字
   > 雙引號(")內寫法是\
-{=文本翻譯用亂數代號}名字
+{=文本翻譯用亂數代號}名字 ([字串](https://zh.wikipedia.org/zh-tw/%E5%AD%97%E7%AC%A6%E4%B8%B2))
 - **voice** 聲調
   >目前有底下這幾種\
 curt ironic earnest softspoken 
 - **age** 年齡 (正整數數值)
   > 照遊戲內預設成年年齡來說，會是20以上
-- **default_group** 預設隊伍群組
+- **default_group** 預設隊伍群組 ([字串](https://zh.wikipedia.org/zh-tw/%E5%AD%97%E7%AC%A6%E4%B8%B2))
   > 遊戲隊伍裡的分類，有這幾種:\
 Infantry, Cavalry, Ranged, HorseArcher, Skinrmisher, HeavyInfantry, LightCavalry, HeavyCavalry\
 對應遊戲中的隊伍分類
@@ -57,12 +57,12 @@ Infantry, Cavalry, Ranged, HorseArcher, Skinrmisher, HeavyInfantry, LightCavalry
 那麼會隨著遊戲進行，自動產生以這角色為範本的新角色
 - **is_hero** 是否為英雄 ([布林值](https://zh.wikipedia.org/zh-tw/%E5%B8%83%E6%9E%97_(%E8%B3%87%E6%96%99%E9%A1%9E%E5%9E%8B)))
 - **is_female** 是否為女性角色 ([布林值](https://zh.wikipedia.org/zh-tw/%E5%B8%83%E6%9E%97_(%E8%B3%87%E6%96%99%E9%A1%9E%E5%9E%8B)))
-- **culture** 文化
+- **culture** 文化 ([字串](https://zh.wikipedia.org/zh-tw/%E5%AD%97%E7%AC%A6%E4%B8%B2))
   > Culture.文化ID\
 \
-在Native裡，文化ID有這幾種:\
+在Native裡，文化ID有這幾種:\ 
 empire, sturgia, battania, vlandia, aserai, khuzait
-- **Occupation** 身份
+- **Occupation** 身份 ([字串](https://zh.wikipedia.org/zh-tw/%E5%AD%97%E7%AC%A6%E4%B8%B2))
   > 目前已知身份有這幾種:\
 NotAssigned(無身份)\
 Lord(領主)\
@@ -71,9 +71,9 @@ Lord(領主)\
 Wanderer (流浪者/可招募同伴)\
 Outlaw (法外者)\
 還有一個目前還沒有看到的 Preacher (傳道者/傳播者)
-- **civilianTemplate** 市民定裝範本參考對象
-- **battleTemplate** 戰鬥定裝範本參考對象
-- **skill_template** 技能範本參考對象
+- **civilianTemplate** 市民定裝範本參考對象 ([字串](https://zh.wikipedia.org/zh-tw/%E5%AD%97%E7%AC%A6%E4%B8%B2))
+- **battleTemplate** 戰鬥定裝範本參考對象 ([字串](https://zh.wikipedia.org/zh-tw/%E5%AD%97%E7%AC%A6%E4%B8%B2))
+- **skill_template** 技能範本參考對象 ([字串](https://zh.wikipedia.org/zh-tw/%E5%AD%97%E7%AC%A6%E4%B8%B2))
 
 
 
