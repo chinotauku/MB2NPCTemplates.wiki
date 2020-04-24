@@ -1,4 +1,4 @@
-[首頁]()
+[首頁](https://github.com/chinotauku/MB2NPCTemplates/wiki)
 - [教學(整理中)](https://github.com/chinotauku/MB2NPCTemplates/wiki/1-Turorial-%7C-%E6%95%99%E5%AD%B8)
   - [模組資料夾結構]()
   - [基本的XML與模組META]()
