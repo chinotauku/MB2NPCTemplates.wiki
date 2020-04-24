@@ -72,10 +72,11 @@ Wanderer (流浪者/可招募同伴)\
 Outlaw (法外者)\
 還有一個目前還沒有看到的 Preacher (傳道者/傳播者)
 - **civilianTemplate** 市民定裝範本參考對象 ([字串](https://zh.wikipedia.org/zh-tw/%E5%AD%97%E7%AC%A6%E4%B8%B2))
+  > 預設好的裝備定裝模板，省去一個個自訂的時間
 - **battleTemplate** 戰鬥定裝範本參考對象 ([字串](https://zh.wikipedia.org/zh-tw/%E5%AD%97%E7%AC%A6%E4%B8%B2))
+  > 同上
 - **skill_template** 技能範本參考對象 ([字串](https://zh.wikipedia.org/zh-tw/%E5%AD%97%E7%AC%A6%E4%B8%B2))
-
-
+  > 同上，是預設技能模板
 
 ## 臉部 face
 
