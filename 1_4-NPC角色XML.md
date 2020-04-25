@@ -119,7 +119,7 @@ Outlaw (法外者)\
           BraidedAboveEars, Ukrainian, VeryShort, Resting_on_shoulders, Bobbed
 - **beard_tags**
   > 基本寫法\
-  <hair_tag name ="鬍型名稱"/>\
+  <beard_tag name ="鬍型名稱"/>\
   \
   已知鬍型標籤有這幾種 (如果不行，請把中間大寫的英文字母替換成"_小寫英文字母")\
   >> NoBeard (Cleanshaven), ThinMustache, MustacheAndPatch,MediumMustache,WaxedMustache,DrooptyMustache,
@@ -127,8 +127,34 @@ Outlaw (法外者)\
           MediumDutch, LightShortBeard, HeavyShortBeard, PointedShortBeard, LightBeard, HeavyLongBeard, LongScragglyBeard, LongTiedBeard,
           DroopingMustacheAndBeard, TiedBeardShavenCheeks, DutchTiedBeard
 
-接下來我以底下這個角色為範例，講解上面這一大段
+\
+接下來我以底下這個角色為範例，講解上面這一大段\
+![範例角色](https://github.com/chinotauku/MB2NPCTemplates/blob/master/githubResources/images/template_face.png)
 
+這角色的代碼是
+````
+<BodyProperties version="4" age="25.84" weight="0.5" build="0.5"  key="0028C80CC00022838B847B9BCACDB50E11FF879679942BB891A5FE077500B3D601A776130A95E458000000000000000000000000000000000000000067447005"  />
+````
+
+轉換到**face**這個標籤裡會是這樣
+````
+<face>
+ <BodyProperties version="4" age="25.84" weight="0.5" build="0.5"  key="0028C80CC00022838B847B9BCACDB50E11FF879679942BB891A5FE077500B3D601A776130A95E458000000000000000000000000000000000000000067447005"  />
+</face>
+````
+再來因為髮型與鬍型會被Wanderer(流浪者)這個身份隨機洗掉，\
+所以必須額外指定標籤，完整語法會長這樣
+````
+<face>
+ <BodyProperties version="4" age="25.84" weight="0.5" build="0.5"  key="0028C80CC00022838B847B9BCACDB50E11FF879679942BB891A5FE077500B3D601A776130A95E458000000000000000000000000000000000000000067447005"  />
+ <hair_tags>
+  <hair_tag name ="髮型名稱"/>
+ </hair_tags>
+ <beard_tags>
+  <beard_tag name ="鬍型名稱"/>
+ </beard_tags>
+</face>
+````
 
 ## 技能 Skills
 
