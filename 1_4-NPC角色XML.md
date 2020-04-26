@@ -176,5 +176,8 @@ Outlaw (法外者)\
       - hair_tags
         - hair_tag
     - skills
+      - skill
     - feats
+      - feat
     - Traits
+      - Trait
