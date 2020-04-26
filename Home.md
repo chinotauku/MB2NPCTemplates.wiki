@@ -3,7 +3,9 @@
 English version go [here](https://github.com/chinotauku/MB2NPCTemplates/wiki/0-Home-EN).
 
 請點選**側邊欄位**，選擇你要找的步驟。
-
+ \
+ \
+ \
 
 ## 或者你想要簡易地快速創作角色
 
