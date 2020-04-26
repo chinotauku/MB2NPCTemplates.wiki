@@ -7,4 +7,6 @@ English version go [here](https://github.com/chinotauku/MB2NPCTemplates/wiki/0-H
 
 ## 或者你想要簡易地快速創作角色
 
-流浪者創作器 [Bannerlord Wanderer Creator](https://butterlord.com/wanderers/)
+[如何輸出角色代碼](https://github.com/chinotauku/MB2NPCTemplates/wiki/1_3-%E6%8D%8F%E8%A7%92%E8%89%B2%E8%88%87%E8%BC%B8%E5%87%BA%E4%BB%A3%E7%A2%BC)
+
+推薦網頁：流浪者創作器 [Bannerlord Wanderer Creator](https://butterlord.com/wanderers/)
