@@ -13,5 +13,5 @@
     - [技能(Skills)]()
     - [特徵(Traits)]()
     - [裝備(EquipmentSet)]()
-  
+- [XML說明文件]()
 - [範例模組](https://github.com/chinotauku/MB2NPCTemplates/wiki/2-Exmaple-%7C-%E7%AF%84%E4%BE%8B)
