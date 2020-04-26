@@ -166,21 +166,3 @@ Outlaw (法外者)\
 ## 特徵 Traits
 
 ## 裝備 EquipmentSet
-
-## XML資料結構
-- NPCCharacters
-  - NPCCharacter
-    - face
-      - face_key_template
-      - BodyProperties
-      - BodyPropertiesMax
-      - beard_tags
-        - beard_tag
-      - hair_tags
-        - hair_tag
-    - skills
-      - skill
-    - feats
-      - feat
-    - Traits
-      - Trait
