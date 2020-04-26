@@ -1,20 +1,5 @@
 # NPC角色XML
 
-## XML資料結構
-- NPCCharacters
-  - NPCCharacter
-    - face
-      - face_key_template
-      - BodyProperties
-      - BodyPropertiesMax
-      - beard_tags
-        - beard_tag
-      - hair_tags
-        - hair_tag
-    - skills
-    - feats
-    - Traits
-
 ## 如何開始
 
 新的XML裡開頭結尾標籤寫法如下
@@ -24,14 +9,13 @@
 
 </NPCCharacters>>
 ````
-
+一個NPCCharacters中，其實可以寫無數個角色在裡頭。
 每當製作一個新的角色，要用**NPCCharacter**這個標籤包著
 ````
   <NPCCharacter>
   </NPCCharacter>
 ````
 
-一個NPC角色(NPCCharacters)XML中，其實可以寫無數個角色在裡頭。
 接下來可以開始寫關於角色的詳細資訊了
 
 ## 基本資訊 NPCCHaracter
@@ -179,3 +163,18 @@ Outlaw (法外者)\
 ## 特徵 Traits
 
 ## 裝備 EquipmentSet
+
+## XML資料結構
+- NPCCharacters
+  - NPCCharacter
+    - face
+      - face_key_template
+      - BodyProperties
+      - BodyPropertiesMax
+      - beard_tags
+        - beard_tag
+      - hair_tags
+        - hair_tag
+    - skills
+    - feats
+    - Traits
