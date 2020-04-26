@@ -65,11 +65,14 @@ Infantry, Cavalry, Ranged, HorseArcher, Skinrmisher, HeavyInfantry, LightCavalry
   > 目前已知身份有這幾種:\
 NotAssigned(無身份)\
 Lord(領主)\
-[村莊] Headman (頭領/頭人)、RuralNotable (地主)\
-[城鎮] Artisan 工藝師、Merchant (商人)、GangLeader(幫派領袖)\
 Wanderer (流浪者/可招募同伴)\
 Outlaw (法外者)\
-還有一個目前還沒有看到的 Preacher (傳道者/傳播者)
+[村莊] Headman (頭領/頭人)、RuralNotable (地主)\
+[城鎮] 
+  >> Artisan 工藝師、Merchant (商人)、GangLeader(幫派領袖)\
+
+[任務出現] Preacher (傳道者/傳播者)
+[]
 - **civilianTemplate** 市民定裝範本參考對象 ([字串](https://zh.wikipedia.org/zh-tw/%E5%AD%97%E7%AC%A6%E4%B8%B2))
   > 預設好的裝備定裝模板，省去一個個自訂的時間
 - **battleTemplate** 戰鬥定裝範本參考對象 ([字串](https://zh.wikipedia.org/zh-tw/%E5%AD%97%E7%AC%A6%E4%B8%B2))
