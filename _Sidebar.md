@@ -7,7 +7,7 @@
     - [XML定義與連接]()
     - [XML路徑連結]()
   - [捏角色與輸出代碼](https://github.com/chinotauku/MB2NPCTemplates/wiki/1_3-%E6%8D%8F%E8%A7%92%E8%89%B2%E8%88%87%E8%BC%B8%E5%87%BA%E4%BB%A3%E7%A2%BC)
-  - [NPC角色XML (NPCCharacters)]()
+  - [NPC角色XML (NPCCharacters)](https://github.com/chinotauku/MB2NPCTemplates/wiki/1_4-NPC%E8%A7%92%E8%89%B2XML)
     - [基本資訊]()
     - [臉部(face)]()
     - [技能(Skills)]()
