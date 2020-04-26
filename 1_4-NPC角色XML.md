@@ -1,6 +1,21 @@
 # NPC角色XML
 
-一個NPC角色XML中，其實可以寫無數個角色在裡頭。
+## XML資料結構
+- NPCCharacters
+  - NPCCharacter
+    - face
+      - face_key_template
+      - BodyProperties
+      - BodyPropertiesMax
+      - beard_tags
+        - beard_tag
+      - hair_tags
+        - hair_tag
+    - skills
+    - feats
+    - Traits
+
+## 如何開始
 
 新的XML裡開頭結尾標籤寫法如下
 ````
@@ -16,6 +31,7 @@
   </NPCCharacter>
 ````
 
+一個NPC角色(NPCCharacters)XML中，其實可以寫無數個角色在裡頭。
 接下來可以開始寫關於角色的詳細資訊了
 
 ## 基本資訊 NPCCHaracter
