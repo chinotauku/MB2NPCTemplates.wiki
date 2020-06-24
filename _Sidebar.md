@@ -12,6 +12,6 @@
     - [臉部(face)](https://github.com/chinotauku/MB2NPCTemplates/wiki/1_4-NPC%E8%A7%92%E8%89%B2XML#%E8%87%89%E9%83%A8-face)
     - [技能(Skills)](https://github.com/chinotauku/MB2NPCTemplates/wiki/1_4-NPC%E8%A7%92%E8%89%B2XML#%E6%8A%80%E8%83%BD-skills)
     - [特徵(Traits)](https://github.com/chinotauku/MB2NPCTemplates/wiki/1_4-NPC%E8%A7%92%E8%89%B2XML)
-    - [裝備(EquipmentSet)]()
+    - [裝備(EquipmentSet)](https://github.com/chinotauku/MB2NPCTemplates/wiki/1_4-NPC%E8%A7%92%E8%89%B2XML#%E8%A3%9D%E5%82%99-equipmentset)
 - [XML說明文件](https://github.com/chinotauku/MB2NPCTemplates/wiki/8-XML%E8%AA%AA%E6%98%8E%E6%96%87%E4%BB%B6)
 - [範例模組](https://github.com/chinotauku/MB2NPCTemplates/wiki/9-Exmaple-%7C-%E7%AF%84%E4%BE%8B)
