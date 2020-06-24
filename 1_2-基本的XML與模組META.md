@@ -43,7 +43,7 @@ XML的基本語法結構長這樣
 
 
 很簡單，對吧？\
-那麼就可以開始著手寫[模組資訊]()與[角色XML]()
+那麼就可以開始[捏角色](https://github.com/chinotauku/MB2NPCTemplates/wiki/1_3-%E6%8D%8F%E8%A7%92%E8%89%B2%E8%88%87%E8%BC%B8%E5%87%BA%E4%BB%A3%E7%A2%BC)吧！
 
 ## 模組META(SubModule)
 
