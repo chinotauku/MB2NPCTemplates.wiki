@@ -9,7 +9,7 @@
   - [捏角色與輸出代碼](https://github.com/chinotauku/MB2NPCTemplates/wiki/1_3-%E6%8D%8F%E8%A7%92%E8%89%B2%E8%88%87%E8%BC%B8%E5%87%BA%E4%BB%A3%E7%A2%BC)
   - [NPC角色XML (NPCCharacters)](https://github.com/chinotauku/MB2NPCTemplates/wiki/1_4-NPC%E8%A7%92%E8%89%B2XML)
     - [基本資訊](https://github.com/chinotauku/MB2NPCTemplates/wiki/1_4-NPC%E8%A7%92%E8%89%B2XML#%E5%9F%BA%E6%9C%AC%E8%B3%87%E8%A8%8A-npccharacter)
-    - [臉部(face)]()
+    - [臉部(face)](https://github.com/chinotauku/MB2NPCTemplates/wiki/1_4-NPC%E8%A7%92%E8%89%B2XML#%E8%87%89%E9%83%A8-face)
     - [技能(Skills)]()
     - [特徵(Traits)](https://github.com/chinotauku/MB2NPCTemplates/wiki/1_4-NPC%E8%A7%92%E8%89%B2XML)
     - [裝備(EquipmentSet)]()
